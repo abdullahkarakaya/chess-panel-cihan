@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:34:35",
+ "generated": "2026-11-28T20:12:07",
  "games": 500,
  "total_games": 500,
  "username": "lordtimur07",
@@ -1475,6 +1475,359 @@
    "game": "https://www.chess.com/game/live/187476378502"
   }
  ],
+ "progress": {
+  "time_control": "600",
+  "recent_days": 14,
+  "recent_label": "15 Kas – 28 Kas",
+  "recent_games": 40,
+  "base_games": 455,
+  "enough": true,
+  "rating": {
+   "before": 727,
+   "now": 734,
+   "base_start": 829
+  },
+  "metrics": [
+   {
+    "key": "accuracy",
+    "name": "Ortalama isabet",
+    "unit": "%",
+    "better": "higher",
+    "base": 85.1,
+    "recent": 86.2,
+    "trend": "better"
+   },
+   {
+    "key": "blunders_pg",
+    "name": "Oyun başına büyük hata",
+    "unit": "",
+    "better": "lower",
+    "base": 1.24,
+    "recent": 1.2,
+    "trend": "same"
+   },
+   {
+    "key": "hanging_100",
+    "name": "Taş bırakma (100 oyunda)",
+    "unit": "",
+    "better": "lower",
+    "base": 38.2,
+    "recent": 37.5,
+    "trend": "same"
+   },
+   {
+    "key": "unpunished_100",
+    "name": "Rakibin hatasını cezalandırmama (100 oyunda)",
+    "unit": "",
+    "better": "lower",
+    "base": 47.5,
+    "recent": 45.0,
+    "trend": "better"
+   },
+   {
+    "key": "conversion",
+    "name": "Kazanılmış oyunu çevirme",
+    "unit": "%",
+    "better": "higher",
+    "base": 72.3,
+    "recent": 86.4,
+    "trend": "better",
+    "base_n": 264,
+    "recent_n": 22
+   },
+   {
+    "key": "score",
+    "name": "Puan oranı",
+    "unit": "%",
+    "better": "higher",
+    "base": 48.0,
+    "recent": 52.5,
+    "trend": "better"
+   },
+   {
+    "key": "timeout_100",
+    "name": "Süreden kayıp (100 oyunda)",
+    "unit": "",
+    "better": "lower",
+    "base": 2.2,
+    "recent": 5.0,
+    "trend": "worse"
+   },
+   {
+    "key": "think_mid",
+    "name": "Orta oyunda hamle başına düşünme",
+    "unit": "sn",
+    "better": null,
+    "base": 10.6,
+    "recent": 8.1,
+    "trend": null
+   },
+   {
+    "key": "time_left",
+    "name": "Oyun sonunda kalan süre (medyan)",
+    "unit": "sn",
+    "better": null,
+    "base": 391,
+    "recent": 413,
+    "trend": null
+   }
+  ],
+  "weekly": [
+   {
+    "week": "2026-W26",
+    "games": 20,
+    "accuracy": 86.0,
+    "blunders_pg": 1.4,
+    "hanging_100": 20.0,
+    "unpunished_100": 70.0,
+    "score": 60.0,
+    "timeout_100": 0.0,
+    "rating_end": 856
+   },
+   {
+    "week": "2026-W27",
+    "games": 42,
+    "accuracy": 85.1,
+    "blunders_pg": 1.43,
+    "hanging_100": 31.0,
+    "unpunished_100": 54.8,
+    "score": 48.8,
+    "timeout_100": 9.5,
+    "rating_end": 853
+   },
+   {
+    "week": "2026-W28",
+    "games": 19,
+    "accuracy": 84.4,
+    "blunders_pg": 1.42,
+    "hanging_100": 36.8,
+    "unpunished_100": 73.7,
+    "score": 52.6,
+    "timeout_100": 0.0,
+    "rating_end": 861
+   },
+   {
+    "week": "2026-W29",
+    "games": 13,
+    "accuracy": 83.4,
+    "blunders_pg": 1.15,
+    "hanging_100": 15.4,
+    "unpunished_100": 46.2,
+    "score": 42.3,
+    "timeout_100": 0.0,
+    "rating_end": 846
+   },
+   {
+    "week": "2026-W30",
+    "games": 25,
+    "accuracy": 85.7,
+    "blunders_pg": 1.04,
+    "hanging_100": 36.0,
+    "unpunished_100": 48.0,
+    "score": 56.0,
+    "timeout_100": 8.0,
+    "rating_end": 871
+   },
+   {
+    "week": "2026-W31",
+    "games": 22,
+    "accuracy": 85.7,
+    "blunders_pg": 1.09,
+    "hanging_100": 40.9,
+    "unpunished_100": 31.8,
+    "score": 34.1,
+    "timeout_100": 4.5,
+    "rating_end": 823
+   },
+   {
+    "week": "2026-W32",
+    "games": 18,
+    "accuracy": 85.2,
+    "blunders_pg": 1.44,
+    "hanging_100": 33.3,
+    "unpunished_100": 55.6,
+    "score": 50.0,
+    "timeout_100": 0.0,
+    "rating_end": 824
+   },
+   {
+    "week": "2026-W33",
+    "games": 47,
+    "accuracy": 84.9,
+    "blunders_pg": 1.47,
+    "hanging_100": 46.8,
+    "unpunished_100": 55.3,
+    "score": 46.8,
+    "timeout_100": 4.3,
+    "rating_end": 802
+   },
+   {
+    "week": "2026-W34",
+    "games": 43,
+    "accuracy": 87.1,
+    "blunders_pg": 1.14,
+    "hanging_100": 30.2,
+    "unpunished_100": 30.2,
+    "score": 50.0,
+    "timeout_100": 0.0,
+    "rating_end": 806
+   },
+   {
+    "week": "2026-W35",
+    "games": 25,
+    "accuracy": 87.4,
+    "blunders_pg": 1.04,
+    "hanging_100": 56.0,
+    "unpunished_100": 36.0,
+    "score": 54.0,
+    "timeout_100": 0.0,
+    "rating_end": 814
+   },
+   {
+    "week": "2026-W36",
+    "games": 15,
+    "accuracy": 82.5,
+    "blunders_pg": 1.27,
+    "hanging_100": 26.7,
+    "unpunished_100": 53.3,
+    "score": 36.7,
+    "timeout_100": 0.0,
+    "rating_end": 780
+   },
+   {
+    "week": "2026-W37",
+    "games": 26,
+    "accuracy": 84.9,
+    "blunders_pg": 1.23,
+    "hanging_100": 38.5,
+    "unpunished_100": 53.8,
+    "score": 50.0,
+    "timeout_100": 3.8,
+    "rating_end": 782
+   },
+   {
+    "week": "2026-W38",
+    "games": 9,
+    "accuracy": 82.7,
+    "blunders_pg": 1.0,
+    "hanging_100": 55.6,
+    "unpunished_100": 22.2,
+    "score": 44.4,
+    "timeout_100": 0.0,
+    "rating_end": 774
+   },
+   {
+    "week": "2026-W39",
+    "games": 12,
+    "accuracy": 82.7,
+    "blunders_pg": 1.75,
+    "hanging_100": 75.0,
+    "unpunished_100": 83.3,
+    "score": 50.0,
+    "timeout_100": 0.0,
+    "rating_end": 782
+   },
+   {
+    "week": "2026-W40",
+    "games": 27,
+    "accuracy": 84.4,
+    "blunders_pg": 1.0,
+    "hanging_100": 33.3,
+    "unpunished_100": 37.0,
+    "score": 44.4,
+    "timeout_100": 0.0,
+    "rating_end": 755
+   },
+   {
+    "week": "2026-W41",
+    "games": 12,
+    "accuracy": 85.0,
+    "blunders_pg": 1.58,
+    "hanging_100": 33.3,
+    "unpunished_100": 33.3,
+    "score": 66.7,
+    "timeout_100": 0.0,
+    "rating_end": 786
+   },
+   {
+    "week": "2026-W42",
+    "games": 19,
+    "accuracy": 83.7,
+    "blunders_pg": 1.05,
+    "hanging_100": 52.6,
+    "unpunished_100": 47.4,
+    "score": 31.6,
+    "timeout_100": 0.0,
+    "rating_end": 738
+   },
+   {
+    "week": "2026-W43",
+    "games": 14,
+    "accuracy": 83.4,
+    "blunders_pg": 0.86,
+    "hanging_100": 35.7,
+    "unpunished_100": 35.7,
+    "score": 28.6,
+    "timeout_100": 0.0,
+    "rating_end": 688
+   },
+   {
+    "week": "2026-W44",
+    "games": 19,
+    "accuracy": 84.7,
+    "blunders_pg": 1.16,
+    "hanging_100": 31.6,
+    "unpunished_100": 42.1,
+    "score": 52.6,
+    "timeout_100": 0.0,
+    "rating_end": 695
+   },
+   {
+    "week": "2026-W45",
+    "games": 14,
+    "accuracy": 85.6,
+    "blunders_pg": 1.14,
+    "hanging_100": 50.0,
+    "unpunished_100": 42.9,
+    "score": 57.1,
+    "timeout_100": 0.0,
+    "rating_end": 711
+   },
+   {
+    "week": "2026-W46",
+    "games": 21,
+    "accuracy": 86.7,
+    "blunders_pg": 1.19,
+    "hanging_100": 38.1,
+    "unpunished_100": 33.3,
+    "score": 45.2,
+    "timeout_100": 4.8,
+    "rating_end": 711
+   },
+   {
+    "week": "2026-W47",
+    "games": 13,
+    "accuracy": 85.7,
+    "blunders_pg": 1.38,
+    "hanging_100": 23.1,
+    "unpunished_100": 76.9,
+    "score": 53.8,
+    "timeout_100": 0.0,
+    "rating_end": 719
+   },
+   {
+    "week": "2026-W48",
+    "games": 20,
+    "accuracy": 86.0,
+    "blunders_pg": 1.1,
+    "hanging_100": 50.0,
+    "unpunished_100": 35.0,
+    "score": 55.0,
+    "timeout_100": 5.0,
+    "rating_end": 734
+   }
+  ]
+ },
  "plan": {
   "focus": [
    {
