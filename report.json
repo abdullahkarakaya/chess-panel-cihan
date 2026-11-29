@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:12:07",
+ "generated": "2026-11-29T23:08:17",
  "games": 500,
  "total_games": 500,
  "username": "lordtimur07",
@@ -7,132 +7,132 @@
  "main_time_control": "600",
  "main_time_class": "rapid",
  "results": {
-  "white": {
-   "win": 118,
-   "loss": 123,
-   "draw": 12
+  "black": {
+   "win": 112,
+   "loss": 128,
+   "draw": 8
   },
   "all": {
-   "win": 231,
-   "loss": 249,
-   "draw": 20
+   "win": 228,
+   "loss": 253,
+   "draw": 19
   },
-  "black": {
-   "loss": 126,
-   "draw": 8,
-   "win": 113
+  "white": {
+   "loss": 125,
+   "win": 116,
+   "draw": 11
   }
  },
- "avg_accuracy": 85.2,
+ "avg_accuracy": 85.1,
  "per_game": {
   "inaccuracy": 1.82,
-  "mistake": 0.73,
-  "blunder": 1.24
+  "mistake": 0.72,
+  "blunder": 1.25
  },
- "missed_per_game": 0.67,
+ "missed_per_game": 0.66,
  "phases": {
   "opening": {
-   "moves": 5708,
+   "moves": 5699,
    "accuracy": 84.6,
    "blunder_rate": 3.7,
    "mistake_rate": 2.8,
-   "share_of_blunders": 33.9
+   "share_of_blunders": 33.5
   },
   "middlegame": {
-   "moves": 4753,
-   "accuracy": 84.1,
-   "blunder_rate": 6.1,
-   "mistake_rate": 3.0,
-   "share_of_blunders": 46.8
+   "moves": 4642,
+   "accuracy": 83.8,
+   "blunder_rate": 6.4,
+   "mistake_rate": 3.1,
+   "share_of_blunders": 47.4
   },
   "endgame": {
-   "moves": 3874,
-   "accuracy": 91.7,
+   "moves": 3871,
+   "accuracy": 91.5,
    "blunder_rate": 3.1,
    "mistake_rate": 1.5,
-   "share_of_blunders": 19.4
+   "share_of_blunders": 19.1
   }
  },
  "clock_buckets": [
   {
    "bucket": "<30 sn",
-   "moves": 81,
-   "accuracy": 92.7,
+   "moves": 82,
+   "accuracy": 92.4,
    "blunder_rate": 4.9
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 64,
-   "accuracy": 95.6,
-   "blunder_rate": 3.1
+   "moves": 66,
+   "accuracy": 95.7,
+   "blunder_rate": 3.0
   },
   {
    "bucket": "1 dk-3 dk",
-   "moves": 650,
-   "accuracy": 92.2,
-   "blunder_rate": 3.7
+   "moves": 625,
+   "accuracy": 91.9,
+   "blunder_rate": 3.5
   },
   {
    "bucket": "3 dk-6 dk",
-   "moves": 2569,
-   "accuracy": 89.7,
-   "blunder_rate": 4.4
+   "moves": 2478,
+   "accuracy": 89.8,
+   "blunder_rate": 4.2
   },
   {
    "bucket": "6 dk+",
-   "moves": 10971,
-   "accuracy": 85.1,
-   "blunder_rate": 4.3
+   "moves": 10961,
+   "accuracy": 85.0,
+   "blunder_rate": 4.5
   }
  ],
  "think_time": [
   {
    "bucket": "<3 sn",
-   "moves": 1889,
-   "blunder_rate": 2.2,
+   "moves": 1899,
+   "blunder_rate": 2.3,
    "mistake_rate": 1.1
   },
   {
    "bucket": "3 sn-10 sn",
-   "moves": 4583,
+   "moves": 4499,
    "blunder_rate": 5.0,
-   "mistake_rate": 2.0
+   "mistake_rate": 2.1
   },
   {
    "bucket": "10 sn-30 sn",
-   "moves": 1839,
-   "blunder_rate": 6.3,
-   "mistake_rate": 4.0
+   "moves": 1814,
+   "blunder_rate": 6.8,
+   "mistake_rate": 3.9
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 270,
-   "blunder_rate": 8.1,
-   "mistake_rate": 5.9
+   "moves": 258,
+   "blunder_rate": 8.5,
+   "mistake_rate": 6.6
   },
   {
    "bucket": "1 dk+",
-   "moves": 46,
-   "blunder_rate": 4.3,
-   "mistake_rate": 2.2
+   "moves": 43,
+   "blunder_rate": 4.7,
+   "mistake_rate": 2.3
   }
  ],
  "timeout_losses": 12,
  "conversion": {
-  "winning_games": 288,
-  "won": 211,
+  "winning_games": 287,
+  "won": 208,
   "drawn": 11,
-  "lost": 66,
+  "lost": 68,
   "lost_on_time": 3,
-  "rate": 73.3
+  "rate": 72.5
  },
  "comeback": {
-  "losing_games": 305,
-  "saved": 85,
-  "rate": 27.9
+  "losing_games": 306,
+  "saved": 83,
+  "rate": 27.1
  },
  "loss_reasons": {
-  "terk": 157,
+  "terk": 161,
   "mat": 53,
   "bırakma": 26,
   "süre": 12,
@@ -142,7 +142,7 @@
   {
    "bucket": "±100",
    "games": 485,
-   "score": 48.7
+   "score": 47.9
   },
   {
    "bucket": "200+ güçlü",
@@ -154,22 +154,22 @@
   {
    "color": "black",
    "opening": "Scandinavian Defense",
-   "games": 99,
-   "score": 40.4,
-   "win": 39,
+   "games": 97,
+   "score": 39.2,
+   "win": 37,
    "loss": 58,
-   "accuracy": 83.6,
-   "opening_blunders_per_game": 0.81
+   "accuracy": 83.2,
+   "opening_blunders_per_game": 0.8
   },
   {
    "color": "white",
    "opening": "Italian Game",
-   "games": 62,
-   "score": 45.2,
-   "win": 27,
-   "loss": 33,
-   "accuracy": 85.0,
-   "opening_blunders_per_game": 0.85
+   "games": 65,
+   "score": 46.2,
+   "win": 29,
+   "loss": 34,
+   "accuracy": 84.9,
+   "opening_blunders_per_game": 0.86
   },
   {
    "color": "black",
@@ -178,68 +178,48 @@
    "score": 44.7,
    "win": 21,
    "loss": 26,
-   "accuracy": 85.6,
-   "opening_blunders_per_game": 0.98
+   "accuracy": 85.8,
+   "opening_blunders_per_game": 0.96
   },
   {
    "color": "black",
    "opening": "Queens Pawn Opening",
-   "games": 33,
-   "score": 53.0,
-   "win": 16,
-   "loss": 14,
-   "accuracy": 84.9,
-   "opening_blunders_per_game": 0.79
-  },
-  {
-   "color": "white",
-   "opening": "Kings Pawn Opening",
-   "games": 27,
-   "score": 57.4,
-   "win": 15,
-   "loss": 11,
-   "accuracy": 88.0,
-   "opening_blunders_per_game": 0.59
-  },
-  {
-   "color": "white",
-   "opening": "French Defense",
-   "games": 25,
-   "score": 72.0,
-   "win": 17,
-   "loss": 6,
-   "accuracy": 84.4,
-   "opening_blunders_per_game": 0.48
-  },
-  {
-   "color": "black",
-   "opening": "Dutch Defense",
-   "games": 17,
-   "score": 47.1,
-   "win": 7,
-   "loss": 8,
-   "accuracy": 84.0,
+   "games": 38,
+   "score": 52.6,
+   "win": 18,
+   "loss": 16,
+   "accuracy": 84.8,
    "opening_blunders_per_game": 0.82
   },
   {
    "color": "white",
-   "opening": "Caro Kann Defense",
-   "games": 17,
-   "score": 61.8,
-   "win": 10,
-   "loss": 6,
-   "accuracy": 85.4,
-   "opening_blunders_per_game": 0.65
+   "opening": "French Defense",
+   "games": 26,
+   "score": 69.2,
+   "win": 17,
+   "loss": 7,
+   "accuracy": 84.4,
+   "opening_blunders_per_game": 0.46
   },
   {
    "color": "white",
-   "opening": "Nimzowitsch Defense",
+   "opening": "Kings Pawn Opening",
+   "games": 26,
+   "score": 57.7,
+   "win": 15,
+   "loss": 11,
+   "accuracy": 88.2,
+   "opening_blunders_per_game": 0.62
+  },
+  {
+   "color": "black",
+   "opening": "Dutch Defense",
    "games": 16,
-   "score": 37.5,
-   "win": 6,
-   "loss": 10,
-   "accuracy": 85.2,
-   "opening_blunders_per_game": 0.5
+   "score": 46.9,
+   "win": 7,
+   "loss": 8,
+   "accuracy": 83.7,
+   "opening_blunders_per_game": 0.81
   },
   {
    "color": "white",
@@ -253,33 +233,33 @@
   },
   {
    "color": "white",
-   "opening": "Giuoco Piano Game",
+   "opening": "Nimzowitsch Defense",
    "games": 15,
-   "score": 50.0,
-   "win": 7,
-   "loss": 7,
-   "accuracy": 87.2,
-   "opening_blunders_per_game": 0.33
-  },
-  {
-   "color": "white",
-   "opening": "Scandinavian Defense",
-   "games": 14,
-   "score": 53.6,
-   "win": 6,
-   "loss": 5,
-   "accuracy": 83.9,
-   "opening_blunders_per_game": 0.57
-  },
-  {
-   "color": "white",
-   "opening": "Sicilian Defense",
-   "games": 14,
-   "score": 25.0,
-   "win": 3,
+   "score": 33.3,
+   "win": 5,
    "loss": 10,
    "accuracy": 84.9,
-   "opening_blunders_per_game": 0.79
+   "opening_blunders_per_game": 0.53
+  },
+  {
+   "color": "white",
+   "opening": "Giuoco Piano Game",
+   "games": 15,
+   "score": 56.7,
+   "win": 8,
+   "loss": 6,
+   "accuracy": 87.5,
+   "opening_blunders_per_game": 0.27
+  },
+  {
+   "color": "white",
+   "opening": "Caro Kann Defense",
+   "games": 15,
+   "score": 56.7,
+   "win": 8,
+   "loss": 6,
+   "accuracy": 85.0,
+   "opening_blunders_per_game": 0.6
   },
   {
    "color": "white",
@@ -290,16 +270,36 @@
    "loss": 6,
    "accuracy": 86.8,
    "opening_blunders_per_game": 1.0
+  },
+  {
+   "color": "white",
+   "opening": "Scandinavian Defense",
+   "games": 13,
+   "score": 50.0,
+   "win": 5,
+   "loss": 5,
+   "accuracy": 84.6,
+   "opening_blunders_per_game": 0.62
+  },
+  {
+   "color": "white",
+   "opening": "Sicilian Defense",
+   "games": 13,
+   "score": 19.2,
+   "win": 2,
+   "loss": 10,
+   "accuracy": 84.4,
+   "opening_blunders_per_game": 0.85
   }
  ],
  "monthly": [
   {
    "month": "2026-06",
-   "games": 38,
+   "games": 20,
    "rating_end": 863,
-   "accuracy": 86.0,
-   "score": 56.6,
-   "blunders_per_game": 1.32
+   "accuracy": 86.2,
+   "score": 52.5,
+   "blunders_per_game": 1.15
   },
   {
    "month": "2026-07",
@@ -335,11 +335,11 @@
   },
   {
    "month": "2026-11",
-   "games": 77,
-   "rating_end": 734,
-   "accuracy": 86.1,
-   "score": 50.6,
-   "blunders_per_game": 1.17
+   "games": 95,
+   "rating_end": 712,
+   "accuracy": 85.5,
+   "score": 48.9,
+   "blunders_per_game": 1.27
   }
  ],
  "worst_blunders": [
@@ -478,23 +478,6 @@
    "win_after": 5.2,
    "phase": "opening",
    "clock": 570.9
-  },
-  {
-   "game": "https://www.chess.com/game/live/170803428342",
-   "ply": 57,
-   "move_no": 29,
-   "played": "Re2",
-   "uci": "e1e2",
-   "best_uci": "a4c4",
-   "opening": "Caro Kann Defense Advance Variation...4.Bd3 Bxd3",
-   "result": "loss",
-   "best": "Qxc4",
-   "pv": "29. Qxc4 dxc4 30. Rc1 Rd8 31. a4 Be7 32. Rxc4 Rd5",
-   "fen": "5rk1/5ppp/4p3/1NbpP3/Q1q2P2/P4N2/6PP/4RK2 w - - 5 29",
-   "win_before": 93.8,
-   "win_after": 3.1,
-   "phase": "middlegame",
-   "clock": 374.6
   },
   {
    "game": "https://www.chess.com/game/live/174192508622",
@@ -684,23 +667,6 @@
    "clock": 462.9
   },
   {
-   "game": "https://www.chess.com/game/live/170733307558",
-   "ply": 60,
-   "move_no": 30,
-   "played": "Kc8",
-   "uci": "d7c8",
-   "best_uci": "d6e7",
-   "opening": "Alekhines Defense Scandinavian Variation",
-   "result": "loss",
-   "best": "Bxe7",
-   "pv": "30...Bxe7 31. Bxe7 Qxe7 32. Qf4 Nf7 33. Qf3 Kc8 34. Qd5",
-   "fen": "3n4/1ppkR1q1/p2b2pp/5pB1/3P4/2P4P/PP4P1/5QK1 b - - 1 30",
-   "win_before": 90.5,
-   "win_after": 2.5,
-   "phase": "middlegame",
-   "clock": 216.5
-  },
-  {
    "game": "https://www.chess.com/game/live/172530779388",
    "ply": 70,
    "move_no": 35,
@@ -852,32 +818,66 @@
    "win_after": 8.0,
    "phase": "opening",
    "clock": 563.4
+  },
+  {
+   "game": "https://www.chess.com/game/live/186468845516",
+   "ply": 46,
+   "move_no": 23,
+   "played": "Rxd3",
+   "uci": "d8d3",
+   "best_uci": "c6h1",
+   "opening": "Scandinavian Defense",
+   "result": "win",
+   "best": "Qh1+",
+   "pv": "23...Qh1+ 24. Ke2 Qxa1 25. Qb5 Be7 26. Bxc5 Bxc5 27. Ne4",
+   "fen": "1k1r1b1r/p5pp/Qpq2p2/2p1p3/8/P1NPB1P1/1P3P1P/R4K2 b - - 0 23",
+   "win_before": 95.2,
+   "win_after": 10.4,
+   "phase": "middlegame",
+   "clock": 467.2
+  },
+  {
+   "game": "https://www.chess.com/game/live/171483695934",
+   "ply": 48,
+   "move_no": 24,
+   "played": "Kc7",
+   "uci": "d6c7",
+   "best_uci": "g8f6",
+   "opening": "Scandinavian Defense",
+   "result": "loss",
+   "best": "Nxf6",
+   "pv": "24...Nxf6 25. Rd1 Qg8+ 26. Kf1 Qg5 27. Bf3 Kc7 28. Ke2",
+   "fen": "r2q2n1/p2b4/1p1k1R2/3pp3/2p5/2P5/P1P1B2Q/R5K1 b - - 1 24",
+   "win_before": 95.6,
+   "win_after": 11.1,
+   "phase": "middlegame",
+   "clock": 466.2
   }
  ],
  "motifs": [
   {
    "motif": "hanging",
    "name": "Taş bıraktı",
-   "count": 189,
-   "per_100": 37.8,
-   "in_lost_games": 104,
-   "cost": 8581
+   "count": 193,
+   "per_100": 38.6,
+   "in_lost_games": 108,
+   "cost": 8763
   },
   {
    "motif": "unpunished",
    "name": "Rakibin hatasını cezalandırmadı",
-   "count": 173,
-   "per_100": 34.6,
+   "count": 171,
+   "per_100": 34.2,
    "in_lost_games": 63,
-   "cost": 6340
+   "cost": 6250
   },
   {
    "motif": "wasted_advantage",
    "name": "Üstün pozisyonda gevşedi",
-   "count": 137,
-   "per_100": 27.4,
-   "in_lost_games": 48,
-   "cost": 5239
+   "count": 139,
+   "per_100": 27.8,
+   "in_lost_games": 50,
+   "cost": 5326
   },
   {
    "motif": "allowed_tactic",
@@ -885,55 +885,55 @@
    "count": 114,
    "per_100": 22.8,
    "in_lost_games": 60,
-   "cost": 4362
+   "cost": 4346
   },
   {
    "motif": "positional",
    "name": "Pozisyonel / uzun vadeli hata",
-   "count": 148,
-   "per_100": 29.6,
+   "count": 144,
+   "per_100": 28.8,
    "in_lost_games": 76,
-   "cost": 3623
+   "cost": 3529
   },
   {
    "motif": "missed_capture",
    "name": "Bedava taşı almadı",
-   "count": 64,
-   "per_100": 12.8,
-   "in_lost_games": 26,
-   "cost": 2842
+   "count": 63,
+   "per_100": 12.6,
+   "in_lost_games": 25,
+   "cost": 2741
   },
   {
    "motif": "allowed_fork",
    "name": "Çatala yakalandı",
-   "count": 64,
-   "per_100": 12.8,
-   "in_lost_games": 28,
-   "cost": 2525
+   "count": 61,
+   "per_100": 12.2,
+   "in_lost_games": 26,
+   "cost": 2418
   },
   {
    "motif": "allowed_mate",
    "name": "Mat tehdidini görmedi",
-   "count": 34,
-   "per_100": 6.8,
-   "in_lost_games": 22,
-   "cost": 2083
+   "count": 36,
+   "per_100": 7.2,
+   "in_lost_games": 23,
+   "cost": 2223
   },
   {
    "motif": "missed_mate",
    "name": "Matı kaçırdı",
-   "count": 14,
-   "per_100": 2.8,
+   "count": 15,
+   "per_100": 3.0,
    "in_lost_games": 4,
-   "cost": 842
+   "cost": 873
   },
   {
    "motif": "missed_fork",
    "name": "Çatalı kaçırdı",
-   "count": 18,
-   "per_100": 3.6,
+   "count": 17,
+   "per_100": 3.4,
    "in_lost_games": 13,
-   "cost": 829
+   "cost": 784
   },
   {
    "motif": "allowed_pin",
@@ -941,7 +941,7 @@
    "count": 18,
    "per_100": 3.6,
    "in_lost_games": 8,
-   "cost": 701
+   "cost": 735
   },
   {
    "motif": "missed_pin",
@@ -972,25 +972,25 @@
    "line": "1. e4 d5",
    "ply": 3,
    "results": {
-    "win": 14,
+    "win": 13,
     "draw": 5,
-    "loss": 14
+    "loss": 15
    },
-   "cost": 218.0,
+   "cost": 218.5,
    "game": "https://www.chess.com/game/live/188218515896"
   },
   {
    "fen": "r1bqkb1r/ppp2ppp/2n5/3np1N1/2B5/8/PPPP1PPP/RNBQK2R w KQkq - 0 6",
    "color": "white",
    "opening": "Italian Game Knight Attack Normal Variation",
-   "times": 16,
+   "times": 17,
    "played": {
-    "Qf3": 11,
+    "Qf3": 12,
     "d3": 5
    },
    "usual": "Qf3",
-   "usual_count": 11,
-   "usual_drop": 16.5,
+   "usual_count": 12,
+   "usual_drop": 16.6,
    "best": "Nxf7",
    "best_uci": "g5f7",
    "pv": "6. Nxf7 Kxf7 7. Qf3+ Ke6 8. Nc3 Nb4 9. O-O c6",
@@ -998,11 +998,11 @@
    "line": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5",
    "ply": 11,
    "results": {
-    "win": 8,
+    "win": 9,
     "draw": 0,
     "loss": 8
    },
-   "cost": 181.9,
+   "cost": 198.8,
    "game": "https://www.chess.com/game/live/188094271262"
   },
   {
@@ -1030,32 +1030,6 @@
    },
    "cost": 173.4,
    "game": "https://www.chess.com/game/live/180014740090"
-  },
-  {
-   "fen": "r3kb1r/ppp2ppp/2n1b3/3Bp1q1/8/5Q2/PPPP1PPP/RNB1K2R w KQkq - 1 8",
-   "color": "white",
-   "opening": "Italian Game Knight Attack Normal Variation",
-   "times": 3,
-   "played": {
-    "Bxe6": 2,
-    "Bxc6+": 1
-   },
-   "usual": "Bxe6",
-   "usual_count": 2,
-   "usual_drop": 47.5,
-   "best": "Bxc6+",
-   "best_uci": "d5c6",
-   "pv": "8. Bxc6+ Kd8 9. Bxb7 Rb8 10. Nc3 Bg4 11. Qd5+ Bd6",
-   "win_before": 93.1,
-   "line": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Qf3 Qxg5 7. Bxd5 Be6",
-   "ply": 15,
-   "results": {
-    "win": 1,
-    "draw": 0,
-    "loss": 2
-   },
-   "cost": 95.1,
-   "game": "https://www.chess.com/game/live/173012790454"
   },
   {
    "fen": "rnbqkbnr/ppp1pppp/8/4N3/4p3/8/PPPP1PPP/RNBQKB1R b KQkq - 1 3",
@@ -1192,6 +1166,31 @@
    "game": "https://www.chess.com/game/live/186458853972"
   },
   {
+   "fen": "r2qkbnr/pppb1ppp/2n1p3/1B1pP3/3P4/8/PPP2PPP/RNBQK1NR w KQkq - 2 5",
+   "color": "white",
+   "opening": "Nimzowitsch Defense Scandinavian Advance Variation",
+   "times": 3,
+   "played": {
+    "f4": 3
+   },
+   "usual": "f4",
+   "usual_count": 3,
+   "usual_drop": 18.9,
+   "best": "a4",
+   "best_uci": "a2a4",
+   "pv": "5. a4 a6 6. Be2 Na5 7. Nf3 c5 8. dxc5 Bxc5",
+   "win_before": 52.3,
+   "line": "1. e4 d5 2. e5 Nc6 3. d4 e6 4. Bb5 Bd7",
+   "ply": 9,
+   "results": {
+    "win": 1,
+    "draw": 0,
+    "loss": 2
+   },
+   "cost": 56.8,
+   "game": "https://www.chess.com/game/live/187473383332"
+  },
+  {
    "fen": "rnbqkb1r/1pp1pppp/p4n2/3P4/2P5/2N5/PP1P1PPP/R1BQKBNR b KQkq - 1 4",
    "color": "black",
    "opening": "Scandinavian Defense Modern Variation",
@@ -1219,32 +1218,6 @@
    "game": "https://www.chess.com/game/live/188225243330"
   },
   {
-   "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/5Q2/PPPP1PPP/RNB1KBNR b KQkq - 1 2",
-   "color": "black",
-   "opening": "Scandinavian Defense",
-   "times": 6,
-   "played": {
-    "d4": 5,
-    "dxe4": 1
-   },
-   "usual": "d4",
-   "usual_count": 5,
-   "usual_drop": 9.2,
-   "best": "dxe4",
-   "best_uci": "d5e4",
-   "pv": "2...dxe4 3. Qxe4 Nf6 4. Qd3 Bd7 5. Nf3 Nc6 6. Qe3",
-   "win_before": 56.5,
-   "line": "1. e4 d5 2. Qf3",
-   "ply": 4,
-   "results": {
-    "win": 3,
-    "draw": 0,
-    "loss": 3
-   },
-   "cost": 46.0,
-   "game": "https://www.chess.com/game/live/186937078732"
-  },
-  {
    "fen": "rnbqkbnr/ppp1pppp/8/4P3/2Bp4/8/PPPP1PPP/RNBQK1NR b KQkq - 1 3",
    "color": "black",
    "opening": "Scandinavian Defense",
@@ -1268,6 +1241,32 @@
    },
    "cost": 39.7,
    "game": "https://www.chess.com/game/live/188201680806"
+  },
+  {
+   "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/5Q2/PPPP1PPP/RNB1KBNR b KQkq - 1 2",
+   "color": "black",
+   "opening": "Scandinavian Defense",
+   "times": 5,
+   "played": {
+    "d4": 4,
+    "dxe4": 1
+   },
+   "usual": "d4",
+   "usual_count": 4,
+   "usual_drop": 9.1,
+   "best": "dxe4",
+   "best_uci": "d5e4",
+   "pv": "2...dxe4 3. Qxe4 Nf6 4. Qd3 Bd7 5. Nf3 Nc6 6. Qe3",
+   "win_before": 56.5,
+   "line": "1. e4 d5 2. Qf3",
+   "ply": 4,
+   "results": {
+    "win": 2,
+    "draw": 0,
+    "loss": 3
+   },
+   "cost": 36.5,
+   "game": "https://www.chess.com/game/live/186937078732"
   },
   {
    "fen": "rnbqkbnr/pp2pppp/8/2p1P3/2Bp4/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
@@ -1348,32 +1347,6 @@
    "game": "https://www.chess.com/game/live/184623778978"
   },
   {
-   "fen": "r1bqkbnr/ppp1p1pp/2n5/3pP3/8/5N2/PPP2PPP/RNBQKB1R b KQkq - 2 5",
-   "color": "black",
-   "opening": "Scandinavian Defense",
-   "times": 4,
-   "played": {
-    "g6": 3,
-    "Bg4": 1
-   },
-   "usual": "g6",
-   "usual_count": 3,
-   "usual_drop": 9.2,
-   "best": "Bg4",
-   "best_uci": "c8g4",
-   "pv": "5...Bg4 6. Bb5 e6 7. Nbd2 Bh5 8. O-O Qd7 9. c3",
-   "win_before": 45.6,
-   "line": "1. e4 d5 2. e5 f6 3. d4 fxe5 4. dxe5 Nc6 5. Nf3",
-   "ply": 10,
-   "results": {
-    "win": 3,
-    "draw": 0,
-    "loss": 1
-   },
-   "cost": 27.6,
-   "game": "https://www.chess.com/game/live/184396665830"
-  },
-  {
    "fen": "rn1qkb1r/ppp2ppp/3pbn2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R w KQkq - 4 5",
    "color": "white",
    "opening": "Philidor Defense",
@@ -1399,38 +1372,13 @@
    "game": "https://www.chess.com/game/live/186458853972"
   },
   {
-   "fen": "rn1qkbnr/pp2ppp1/2p3p1/3pP3/3P4/8/PPP2PPP/RNBQK1NR w KQkq - 0 6",
-   "color": "white",
-   "opening": "Caro Kann Defense Advance Variation",
-   "times": 3,
-   "played": {
-    "f4": 2,
-    "Nf3": 1
-   },
-   "usual": "f4",
-   "usual_count": 2,
-   "usual_drop": 13.0,
-   "best": "e6",
-   "best_uci": "e5e6",
-   "pv": "6. e6 Nh6 7. Nf3 Qd6 8. Bxh6 gxh6 9. exf7+ Kxf7",
-   "win_before": 61.5,
-   "line": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bg6 5. Bxg6 hxg6",
-   "ply": 11,
-   "results": {
-    "win": 2,
-    "draw": 1,
-    "loss": 0
-   },
-   "cost": 26.0,
-   "game": "https://www.chess.com/game/live/184489706888"
-  },
-  {
    "fen": "r1bqk2r/pppp1Npp/2n2n2/4p3/2B1P3/8/PPPP1bPP/RNBQK2R w KQkq - 0 6",
    "color": "white",
    "opening": "Italian Game Traxler Knight Sacrifice King March Line",
-   "times": 3,
+   "times": 4,
    "played": {
-    "Kxf2": 3
+    "Kxf2": 3,
+    "Kf1": 1
    },
    "usual": "Kxf2",
    "usual_count": 3,
@@ -1442,7 +1390,7 @@
    "line": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Nxf7 Bxf2+",
    "ply": 11,
    "results": {
-    "win": 1,
+    "win": 2,
     "draw": 0,
     "loss": 2
    },
@@ -1450,42 +1398,95 @@
    "game": "https://www.chess.com/game/live/173172684708"
   },
   {
-   "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/5P2/PPPP2PP/RNBQKBNR b KQkq - 0 2",
-   "color": "black",
-   "opening": "Scandinavian Defense",
+   "fen": "r2qkb1r/ppp3pp/2n1p3/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R w KQkq - 0 8",
+   "color": "white",
+   "opening": "Italian Game Knight Attack Normal Variation",
    "times": 4,
    "played": {
-    "d4": 4
+    "Bxd5": 2,
+    "O-O": 2
    },
-   "usual": "d4",
-   "usual_count": 4,
-   "usual_drop": 6.2,
-   "best": "e5",
-   "best_uci": "e7e5",
-   "pv": "2...e5 3. exd5 Qxd5 4. Nc3 Qd8 5. f4 exf4 6. Nf3",
-   "win_before": 55.3,
-   "line": "1. e4 d5 2. f3",
-   "ply": 4,
+   "usual": "Bxd5",
+   "usual_count": 2,
+   "usual_drop": 10.8,
+   "best": "d3",
+   "best_uci": "d2d3",
+   "pv": "8. d3 Qd7 9. Qh5+ g6 10. Qd1 Nb6 11. Bb3 Nd4",
+   "win_before": 57.7,
+   "line": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Qf3 Be6 7. Nxe6 fxe6",
+   "ply": 15,
    "results": {
-    "win": 2,
+    "win": 1,
+    "draw": 0,
+    "loss": 3
+   },
+   "cost": 21.6,
+   "game": "https://www.chess.com/game/live/188094271262"
+  },
+  {
+   "fen": "rnbqkbnr/4pppp/p7/1N6/2pPP3/8/1P3PPP/R1BQKBNR b KQkq - 0 7",
+   "color": "black",
+   "opening": "Queens Gambit Accepted Central Variation Greco Variation",
+   "times": 3,
+   "played": {
+    "Qb6": 1,
+    "Nc6": 1,
+    "Bb7": 1
+   },
+   "usual": "Qb6",
+   "usual_count": 1,
+   "usual_drop": 21.4,
+   "best": "axb5",
+   "best_uci": "a6b5",
+   "pv": "7...axb5 8. Rxa8 Bb7 9. Ra1 e6 10. f3 Nc6 11. Ne2",
+   "win_before": 44.2,
+   "line": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 a6 7. Nxb5",
+   "ply": 14,
+   "results": {
+    "win": 1,
     "draw": 0,
     "loss": 2
    },
-   "cost": 24.9,
-   "game": "https://www.chess.com/game/live/187476378502"
+   "cost": 21.4,
+   "game": "https://www.chess.com/game/live/184738507864"
+  },
+  {
+   "fen": "rnbqkb1r/1pp1pppp/p4n2/3P4/2P5/5N2/PP1P1PPP/RNBQKB1R b KQkq - 1 4",
+   "color": "black",
+   "opening": "Scandinavian Defense Modern Variation",
+   "times": 3,
+   "played": {
+    "b5": 3
+   },
+   "usual": "b5",
+   "usual_count": 3,
+   "usual_drop": 6.9,
+   "best": "c6",
+   "best_uci": "c7c6",
+   "pv": "4...c6 5. dxc6 Nxc6 6. d4 e5 7. d5 e4 8. Nd4",
+   "win_before": 43.4,
+   "line": "1. e4 d5 2. exd5 Nf6 3. c4 a6 4. Nf3",
+   "ply": 8,
+   "results": {
+    "win": 2,
+    "draw": 0,
+    "loss": 1
+   },
+   "cost": 20.8,
+   "game": "https://www.chess.com/game/live/187493292180"
   }
  ],
  "progress": {
   "time_control": "600",
   "recent_days": 14,
-  "recent_label": "15 Kas – 28 Kas",
-  "recent_games": 40,
-  "base_games": 455,
+  "recent_label": "16 Kas – 29 Kas",
+  "recent_games": 52,
+  "base_games": 443,
   "enough": true,
   "rating": {
-   "before": 727,
-   "now": 734,
-   "base_start": 829
+   "before": 711,
+   "now": 712,
+   "base_start": 864
   },
   "metrics": [
    {
@@ -1494,54 +1495,54 @@
     "unit": "%",
     "better": "higher",
     "base": 85.1,
-    "recent": 86.2,
-    "trend": "better"
+    "recent": 84.8,
+    "trend": "same"
    },
    {
     "key": "blunders_pg",
     "name": "Oyun başına büyük hata",
     "unit": "",
     "better": "lower",
-    "base": 1.24,
-    "recent": 1.2,
-    "trend": "same"
+    "base": 1.22,
+    "recent": 1.44,
+    "trend": "worse"
    },
    {
     "key": "hanging_100",
     "name": "Taş bırakma (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 38.2,
-    "recent": 37.5,
-    "trend": "same"
+    "base": 38.6,
+    "recent": 42.3,
+    "trend": "worse"
    },
    {
     "key": "unpunished_100",
     "name": "Rakibin hatasını cezalandırmama (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 47.5,
-    "recent": 45.0,
-    "trend": "better"
+    "base": 46.3,
+    "recent": 50.0,
+    "trend": "worse"
    },
    {
     "key": "conversion",
     "name": "Kazanılmış oyunu çevirme",
     "unit": "%",
     "better": "higher",
-    "base": 72.3,
-    "recent": 86.4,
+    "base": 72.0,
+    "recent": 77.4,
     "trend": "better",
-    "base_n": 264,
-    "recent_n": 22
+    "base_n": 254,
+    "recent_n": 31
    },
    {
     "key": "score",
     "name": "Puan oranı",
     "unit": "%",
     "better": "higher",
-    "base": 48.0,
-    "recent": 52.5,
+    "base": 47.3,
+    "recent": 51.0,
     "trend": "better"
    },
    {
@@ -1549,17 +1550,17 @@
     "name": "Süreden kayıp (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 2.2,
-    "recent": 5.0,
-    "trend": "worse"
+    "base": 2.5,
+    "recent": 1.9,
+    "trend": "better"
    },
    {
     "key": "think_mid",
     "name": "Orta oyunda hamle başına düşünme",
     "unit": "sn",
     "better": null,
-    "base": 10.6,
-    "recent": 8.1,
+    "base": 10.5,
+    "recent": 8.5,
     "trend": null
    },
    {
@@ -1567,20 +1568,20 @@
     "name": "Oyun sonunda kalan süre (medyan)",
     "unit": "sn",
     "better": null,
-    "base": 391,
-    "recent": 413,
+    "base": 395,
+    "recent": 411,
     "trend": null
    }
   ],
   "weekly": [
    {
     "week": "2026-W26",
-    "games": 20,
-    "accuracy": 86.0,
-    "blunders_pg": 1.4,
-    "hanging_100": 20.0,
-    "unpunished_100": 70.0,
-    "score": 60.0,
+    "games": 2,
+    "accuracy": 87.4,
+    "blunders_pg": 0.5,
+    "hanging_100": 0.0,
+    "unpunished_100": 100.0,
+    "score": 50.0,
     "timeout_100": 0.0,
     "rating_end": 856
    },
@@ -1817,14 +1818,14 @@
    },
    {
     "week": "2026-W48",
-    "games": 20,
-    "accuracy": 86.0,
-    "blunders_pg": 1.1,
-    "hanging_100": 50.0,
-    "unpunished_100": 35.0,
-    "score": 55.0,
-    "timeout_100": 5.0,
-    "rating_end": 734
+    "games": 38,
+    "accuracy": 84.6,
+    "blunders_pg": 1.39,
+    "hanging_100": 47.4,
+    "unpunished_100": 42.1,
+    "score": 48.7,
+    "timeout_100": 2.6,
+    "rating_end": 712
    }
   ]
  },
@@ -1834,44 +1835,44 @@
     "motif": "hanging",
     "title": "Taş güvenliği",
     "tip": "Her hamleden önce iki soru: 'Hangi taşım korumasız?' ve 'Rakibin son hamlesi neye saldırıyor?'",
-    "count": 189,
-    "per_100": 37.8
+    "count": 193,
+    "per_100": 38.6
    },
    {
     "motif": "unpunished",
     "title": "Rakibin hatasını cezalandırma",
     "tip": "Rakip her hamle yaptığında 'Bu hamle neyi korumasız bıraktı?' diye sor.",
-    "count": 173,
-    "per_100": 34.6
+    "count": 171,
+    "per_100": 34.2
    },
    {
     "motif": "wasted_advantage",
     "title": "Kazanılmış oyunu bitirme",
     "tip": "Üstün olduğunda acele etme: önce rakibin karşı şansını kes, sonra taş değişerek sadeleştir.",
-    "count": 137,
-    "per_100": 27.4
+    "count": 139,
+    "per_100": 27.8
    }
   ],
   "weak_openings": [
    {
     "color": "black",
     "opening": "Scandinavian Defense",
-    "games": 99,
-    "score": 40.4,
-    "win": 39,
+    "games": 97,
+    "score": 39.2,
+    "win": 37,
     "loss": 58,
-    "accuracy": 83.6,
-    "opening_blunders_per_game": 0.81
+    "accuracy": 83.2,
+    "opening_blunders_per_game": 0.8
    },
    {
-    "color": "black",
-    "opening": "Alekhines Defense",
-    "games": 47,
-    "score": 44.7,
-    "win": 21,
-    "loss": 26,
-    "accuracy": 85.6,
-    "opening_blunders_per_game": 0.98
+    "color": "white",
+    "opening": "Nimzowitsch Defense",
+    "games": 15,
+    "score": 33.3,
+    "win": 5,
+    "loss": 10,
+    "accuracy": 84.9,
+    "opening_blunders_per_game": 0.53
    }
   ],
   "days": [
@@ -1893,7 +1894,7 @@
     "day": "Çarşamba",
     "tasks": [
      "Açılış alıştırmaları: tekrar eden açılış hataların",
-     "Zayıf açılışlar: Scandinavian Defense (siyah), Alekhines Defense (siyah)"
+     "Zayıf açılışlar: Scandinavian Defense (siyah), Nimzowitsch Defense (beyaz)"
     ]
    },
    {
